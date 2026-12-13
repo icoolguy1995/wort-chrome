@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Wort · Settings</title>
+<style>
+:root{color-scheme:light dark;--mint:light-dark(#006857,#79eaca);--line:light-dark(#dde6e3,#35403f)}
+body{width:326px;margin:0 auto;padding:22px;font:14px/1.45 system-ui;background:light-dark(#fcfdfb,#101818);color:light-dark(#142623,#eff8f5)}
+header,label,section,article{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font: bold 38px Georgia;letter-spacing:-2px;margin:0;color:var(--mint)}
+h2{font-size:12px;letter-spacing:1.6px;text-transform:uppercase;margin:22px 0 8px;color:var(--mint)}
+button,select{border:1px solid var(--line);border-radius:16px;padding:6px 12px;background:transparent;color:inherit;font-weight:600;cursor:pointer}
+button:hover{color:var(--mint)}input{accent-color:var(--mint)}
+section,label,article{padding:9px 0;border-bottom:1px solid var(--line)}
+small{display:block;opacity:.76}p{line-height:1.7}article small{white-space:pre-line}article div{overflow-wrap:anywhere}
+</style>
+<header><h1>Wort.</h1><label>On X <input type="checkbox" id="enabled"></label></header><small id="connection">Checking current tab…</small>
+<p>Hover for literal and contextual meanings. Hold <b>Shift</b> for grammar or <b>Option</b> for the full post. Press <b>Esc</b> to close.</p>
+<h2>On-device model</h2>
+<section><div>Gemini Nano · German → English<small id="tutor">Checking…</small></div><button data-model="tutor">Set up</button></section>
+<small>Keep this window open during downloads. <a href="settings.html?local" target="_blank">Open in a tab</a></small>
+<h2>Reading</h2>
+<label>Hover delay<select id="delay"><option value="150">150 ms</option><option value="300">300 ms</option><option value="600">600 ms</option><option value="900">900 ms</option></select></label>
+<label>Release AI session<select id="idle"><option value="0">After each use</option><option value="120">2 min</option><option value="600">10 min</option></select></label>
+<h2 id="count">Saved words</h2><div id="list"></div>
+<script src="models.js"></script><script src="settings.js"></script></html>
